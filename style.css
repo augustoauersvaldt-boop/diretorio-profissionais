@@ -1,0 +1,90 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Área principal */
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    color: #1e5b91;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Texto inicial */
+p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Botão */
+button {
+    background-color: #2176bd;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 25px;
+}
+
+button:hover {
+    background-color: #14558c;
+}
+
+/* Ficha do profissional */
+.ficha {
+    background-color: #f4f8fc;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    border: 1px solid #d6e4f0;
+}
+
+/* Informações */
+.ficha p {
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #333;
+}
+
+.ficha strong {
+    color: #1e5b91;
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
